@@ -1,0 +1,1 @@
+function e(e,t){let n=t.match(/^(from )?([\d ,.–]+)( mln)? so'm( a month)?( \+ tips)?$/);if(!n)return e(t);let r=n[2]+(n[3]?` ${e(`mln`)}`:``),i=e(n[1]?`from {n} so'm`:`{n} so'm`,{n:r});return n[4]&&(i=e(`{pay} a month`,{pay:i})),n[5]?e(`{pay} + tips`,{pay:i}):i}export{e as t};

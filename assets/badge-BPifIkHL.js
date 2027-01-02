@@ -1,0 +1,1 @@
+var e=e=>e?`ph-fill ph-seal-check vz-prem`:`ph-fill ph-seal-check`;export{e as t};

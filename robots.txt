@@ -1,0 +1,15 @@
+# Vizit's website prototype. The public pages are open to every reader, crawlers and AI assistants included;
+# the signed-in app's screens are not pages to index.
+User-agent: *
+Allow: /
+Disallow: /home
+Disallow: /settings
+Disallow: /business
+Disallow: /connections
+Disallow: /nfc
+Disallow: /signin
+Disallow: /signup
+Disallow: /start
+Disallow: /reset
+Disallow: /join
+Disallow: /__screens

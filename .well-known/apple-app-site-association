@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["658VV8H3R6.uz.vizitco.app"],
+        "components": [
+          { "/": "/x/*" },
+          { "/": "/join/*" }
+        ]
+      }
+    ]
+  }
+}

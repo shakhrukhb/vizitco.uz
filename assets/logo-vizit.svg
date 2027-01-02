@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- the site's logo (web/public/favicon.svg) over its name -->
+  <defs>
+    <linearGradient id="t" x1=".67" y1="0" x2=".33" y2="1"><stop offset="0" stop-color="#232A31"/><stop offset="1" stop-color="#0B0F14"/></linearGradient>
+    <linearGradient id="b" x1=".54" y1="0" x2=".46" y2="1"><stop offset="0" stop-color="#2B6BFF"/><stop offset="1" stop-color="#3FD8E8"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="#FFFFFF"/>
+  <g transform="translate(250 210) scale(3)">
+    <rect width="100" height="100" rx="28" fill="url(#t)"/>
+    <rect x="39.8" y="22" width="20.4" height="59.2" rx="10.2" fill="url(#b)" transform="rotate(21 50 81.2)"/>
+    <rect x="39.8" y="22" width="20.4" height="59.2" rx="10.2" fill="url(#b)" transform="rotate(-21 50 81.2)"/>
+  </g>
+  <text x="407" y="596" text-anchor="middle" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="14" fill="#0B0F14">VIZIT</text>
+</svg>

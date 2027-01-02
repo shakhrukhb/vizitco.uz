@@ -1,0 +1,1 @@
+import{Pi as e,zi as t}from"./Page-s1aeweN-.js";var n=`team.handovers`,r=[],i=864e5,a=(e,t=Date.now())=>Math.ceil((e.at+7*i-t)/i),o=(e,t)=>e.find(e=>e.biz===t&&a(e)>0),s=t=>o(e(n,r),t);function c(e){let[i,a]=t(n,r);return{offer:o(i,e),send:t=>a(n=>[...n.filter(t=>t.biz!==e),{biz:e,to:t,at:Date.now()}]),end:()=>a(t=>t.filter(t=>t.biz!==e))}}export{s as n,c as r,a as t};

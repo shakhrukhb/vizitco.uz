@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- the header's logo tile (.w-logo-tile): a dark square, a V of two blue bars leaning 21° from one bottom point -->
+  <defs>
+    <linearGradient id="t" x1=".67" y1="0" x2=".33" y2="1">
+      <stop offset="0" stop-color="#232A31"/>
+      <stop offset="1" stop-color="#0B0F14"/>
+    </linearGradient>
+    <linearGradient id="b" x1=".54" y1="0" x2=".46" y2="1">
+      <stop offset="0" stop-color="#2B6BFF"/>
+      <stop offset="1" stop-color="#3FD8E8"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="28" fill="url(#t)"/>
+  <rect x="39.8" y="22" width="20.4" height="59.2" rx="10.2" fill="url(#b)" transform="rotate(21 50 81.2)"/>
+  <rect x="39.8" y="22" width="20.4" height="59.2" rx="10.2" fill="url(#b)" transform="rotate(-21 50 81.2)"/>
+</svg>
